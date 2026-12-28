@@ -6,8 +6,11 @@ This repository contains a modified version of the National Land Cover Database 
 To receive notifications of when this data repository is updated, consider using a [file watcher service](https://app.github-file-watcher.com/) to monitor [this GitHub repository](https://github.com/Wireless-Innovation-Forum/6-GHz-AFC) and the `data/nlcd/*` subdirectory. Additionally, modifications to this data repository will be made via pull requests submitted to this GitHub repository.
 
 ## Release History
-### Current Version
-[v1.0](https://github.com/Wireless-Innovation-Forum/6-GHz-AFC/blob/main/data/common_data/category_b1_antennas.csv) - Initial modification to handle roads in rural areas (Published: TBD) [[commit](https://github.com/Wireless-Innovation-Forum/6-GHz-AFC/commit/<TBD>)]
+### Draft Version
+[v1.0](MANIFEST.csv) - Initial modification to handle roads in rural areas (Publication date: TBD).
+
+The three ZIP archives are tracked with Git LFS. The manifest lists each archive's region, source data vintage, and SHA-256 checksum.
+
 ### Previous Versions
    1. None
 
